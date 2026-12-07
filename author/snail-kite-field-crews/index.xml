@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Snail Kite Field Crews | QuantLab 2.0</title>
+    <link>http://maacevedo.github.io/author/snail-kite-field-crews/</link>
+      <atom:link href="http://maacevedo.github.io/author/snail-kite-field-crews/index.xml" rel="self" type="application/rss+xml" />
+    <description>Snail Kite Field Crews</description>
+    <generator>Wowchemy (https://wowchemy.com)</generator><language>en-us</language>
+    <image>
+      <url>http://maacevedo.github.io/author/snail-kite-field-crews/avatar_huc924f975b7584865dd19b497767260d1_413081_270x270_fill_q75_lanczos_center.jpg</url>
+      <title>Snail Kite Field Crews</title>
+      <link>http://maacevedo.github.io/author/snail-kite-field-crews/</link>
+    </image>
+    
+  </channel>
+</rss>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Victro Remley | QuantLab 2.0</title>
+    <link>http://maacevedo.github.io/author/victro-remley/</link>
+      <atom:link href="http://maacevedo.github.io/author/victro-remley/index.xml" rel="self" type="application/rss+xml" />
+    <description>Victro Remley</description>
+    <generator>Wowchemy (https://wowchemy.com)</generator><language>en-us</language>
+    <image>
+      <url>http://maacevedo.github.io/author/victro-remley/avatar_hu96c72fe1cd7dc7146b56207bfbbf8799_8974228_270x270_fill_q75_lanczos_center.jpg</url>
+      <title>Victro Remley</title>
+      <link>http://maacevedo.github.io/author/victro-remley/</link>
+    </image>
+    
+  </channel>
+</rss>

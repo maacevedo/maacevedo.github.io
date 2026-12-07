@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Shea Stone | QuantLab 2.0</title>
+    <link>http://maacevedo.github.io/author/shea-stone/</link>
+      <atom:link href="http://maacevedo.github.io/author/shea-stone/index.xml" rel="self" type="application/rss+xml" />
+    <description>Shea Stone</description>
+    <generator>Wowchemy (https://wowchemy.com)</generator><language>en-us</language>
+    <image>
+      <url>http://maacevedo.github.io/author/shea-stone/avatar_hu703fd4f818d085587612dbd171c1d06c_1497568_270x270_fill_q75_lanczos_center.jpg</url>
+      <title>Shea Stone</title>
+      <link>http://maacevedo.github.io/author/shea-stone/</link>
+    </image>
+    
+  </channel>
+</rss>
