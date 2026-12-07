@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Olivia Drake | QuantLab 2.0</title>
+    <link>http://maacevedo.github.io/author/olivia-drake/</link>
+      <atom:link href="http://maacevedo.github.io/author/olivia-drake/index.xml" rel="self" type="application/rss+xml" />
+    <description>Olivia Drake</description>
+    <generator>Wowchemy (https://wowchemy.com)</generator><language>en-us</language>
+    <image>
+      <url>http://maacevedo.github.io/author/olivia-drake/avatar_hu31cca89b01ac7fdc2e0cc501843c5aca_391269_270x270_fill_q75_lanczos_center.jpg</url>
+      <title>Olivia Drake</title>
+      <link>http://maacevedo.github.io/author/olivia-drake/</link>
+    </image>
+    
+  </channel>
+</rss>
